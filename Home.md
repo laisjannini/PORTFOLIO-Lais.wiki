@@ -1,7 +1,7 @@
 1. Estrutura Geral
 DOCTYPE e <html>: Define que o documento usa HTML5. O atributo lang="pt-BR" indica que o idioma principal é o português do Brasil.
-<head>: Configurações gerais do site, incluindo o link para a fonte Montserrat do Google Fonts e as regras de estilo dentro de <style>.
-<body>: Contém todo o conteúdo visível no site.
+ <head>: Configurações gerais do site, incluindo o link para a fonte Montserrat do Google Fonts e as regras de estilo dentro de <style>.
+ <body>: Contém todo o conteúdo visível no site.
 
 2. Estilos Gerais (CSS)
 Corpo (body):
